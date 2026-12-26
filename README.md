@@ -61,6 +61,7 @@ A curated list of awesome JSON datasets that don't require authentication.
 * [Open Food Facts](https://world.openfoodfacts.org/api/v0/product/5060292302201.json)
 
 ## Gaming
+- [MMO Gold Prices (金价雷达 Gold Radar)](https://banzhuan-data.pages.dev/api/data) - Hourly real-money gold prices for 27 MMO markets (OSRS, WoW Token, EVE PLEX, Albion, DNF, Justice Online), JSON, no auth. Board: https://banzhuan-data.pages.dev/en/ · Open data (CC BY 4.0): https://github.com/KEithwy1030/gold-radar-data
 * [Pokémon](https://pokeapi.co/docsv2/)
   * [Pokémon by Number](http://pokeapi.co/api/v2/pokemon/1/) *(Replace `1` with desired Pokémon number)*
   * [Types](http://pokeapi.co/api/v2/type/1/) *(Replace `1` with another number to retrieve different type)*
